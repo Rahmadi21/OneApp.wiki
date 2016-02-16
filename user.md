@@ -92,6 +92,7 @@ contoh
 /users?kategori=admin
 
 hasil
+
 ```{
     "status": "success",
     "detail": [

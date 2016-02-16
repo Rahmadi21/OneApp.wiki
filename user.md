@@ -93,7 +93,8 @@ contoh
 
 hasil
 
-```{
+```
+{
     "status": "success",
     "detail": [
         {
